@@ -25,7 +25,7 @@ p{max-width:340px;margin:10px auto 0;color:#d6e2f2}
 <p id="dica">Para ter o ícone na tela do celular: no Chrome, toque nos três pontinhos e escolha "Adicionar à tela inicial" ou "Instalar app". No iPhone, use Compartilhar e depois "Adicionar à Tela de Início".</p>
 </main>
 <script>
-var app=/[?&]app=1/.test(location.search)||matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+var app=/[?&]app=1/.test(location.search)||navigator.standalone===true;
 if(app){document.getElementById('dica').textContent='Abrindo…';location.replace(document.getElementById('abrir').href)}
 </script>
 </body>
